@@ -14,11 +14,11 @@ Welcome to the official portfolio of **Hasny Mohomed** — indie game developer,
 
 ---
 
-## Quick Links  
-- Live site: [Hay-me.github.io](https://Hay-me.github.io) 
-- Email: hasny@example.com  
+## Quick Links 
+- Email: hasnym2010@gmail.com
 - Twitter: [@HasnyDev](https://twitter.com/HasnyDev)  
-- Instagram / Behance / YouTube: (Add your links here)  
+- Instagram: [@Hasnym2010](https://www.instagram.com/hasnym2010/)
+- YouTube: [@PhanthomEdge]([https://twitter.com/HasnyDev](https://studio.youtube.com/channel/UCVW7JcrxTyoMF_N-DX7awNg))
 
 ---
 
