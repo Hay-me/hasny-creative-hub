@@ -18,7 +18,7 @@ Welcome to the official portfolio of **Hasny Mohomed** — indie game developer,
 - Email: hasnym2010@gmail.com
 - Twitter: [@HasnyDev](https://twitter.com/HasnyDev)  
 - Instagram: [@Hasnym2010](https://www.instagram.com/hasnym2010/)
-- YouTube: [@PhanthomEdge]([https://twitter.com/HasnyDev](https://studio.youtube.com/channel/UCVW7JcrxTyoMF_N-DX7awNg))
+- YouTube: [@PhanthomEdge](https://studio.youtube.com/channel/UCVW7JcrxTyoMF_N-DX7awNg)
 
 ---
 
